@@ -62,8 +62,34 @@ The project covers the complete data analytics workflow, from data cleaning and 
 5. Power BI Dashboard Development
 6. Business Insights & Reporting
 
+## 📊 Project Dashboard Preview
+
+### 1. Excel Dashboard
+
+![Excel Dashboard](images/Screenshot%202026-12-01%20120524.png)
+
+![Excel Dashboard](images/Screenshot%202026-12-01%20120532.png)
+
+### 2. Power BI Dashboard
+
+![Power BI Dashboard](images/Screenshot%202026-12-01%20121318.png)
+
+![Power BI Dashboard](images/Screenshot%202026-12-01%20121326.png)
+
+---
+
+## 🛠️ Tools & Technologies
+
+- Python (Pandas, NumPy)
+- Microsoft Excel
+- Power BI
+- Data Cleaning & Preprocessing
+- Data Visualization
+- Exploratory Data Analysis (EDA)
+
+
 ## 👨‍💻 Author
-**Zeyad Ahmed**
+**Ziad Khalil**
 
 Aspiring Data Analyst | Python | Excel | Power BI
 
