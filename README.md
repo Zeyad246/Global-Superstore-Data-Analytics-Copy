@@ -64,13 +64,14 @@ The project covers the complete data analytics workflow, from data cleaning and 
 
 ## 📊 Project Dashboard Preview
 
-### 1. Excel Dashboard
+### 1. Power BI Dashboard
+
 
 ![Excel Dashboard](images/Screenshot%202026-12-01%20120524.png)
 
 ![Excel Dashboard](images/Screenshot%202026-12-01%20120532.png)
 
-### 2. Power BI Dashboard
+### 2. Excel Dashboard
 
 ![Power BI Dashboard](images/Screenshot%202026-12-01%20121318.png)
 
