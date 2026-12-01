@@ -65,5 +65,5 @@ The project covers the complete data analytics workflow, from data cleaning and 
 ## 👨‍💻 Author
 **Zeyad Ahmed**
 
-Aspiring Data Analyst | Python | SQL | Excel | Power BI
+Aspiring Data Analyst | Python | Excel | Power BI
 
